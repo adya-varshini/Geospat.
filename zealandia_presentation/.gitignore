@@ -1,0 +1,9 @@
+# big GEBCO files are NOT uploaded (GitHub limit 100 MB); the finished pages in docs/ already contain the maps
+data/*.tif
+data/*.tiff
+data/*.nc
+.Rproj.user/
+.Rhistory
+.RData
+*_cache/
+*.knit.md
