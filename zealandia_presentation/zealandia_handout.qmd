@@ -164,19 +164,24 @@ The histogram typically shows two humps: one at moderate depth (the continental 
 # Limitations and further resources
 
 The outline used here is a simplified polygon, not an official boundary, and the 2,500 m contour is only a teaching proxy: the true boundary is defined by geology, not by one depth [@mortimer2017]. Averaging cells reduces detail, and cells shrink toward the poles, which is why the table uses `cellSize()` for areas. For further reading, *Geocomputation with R* [@lovelace2025] and *Spatial Data Science* [@pebesma2023] cover vector and raster data in depth, and *R for Data Science* [@r4ds] covers the `ggplot2` basics. In short, elevation data and a well-chosen colour scale make a hidden continent visible, which shows how geospatial visualization supports analysis and decisions.
+```{=latex}
+\vspace*{1.2\baselineskip}
+```
+
+
 
 # Exercise for beginners: put yourself on the map
 
-No R experience is needed, and nothing has to be installed: the exercise runs in the browser. Scan the QR code in @fig-qr or open <https://adya-varshini.github.io/DAppt.adya/exercise.html>; the slides are on the same site (<https://adya-varshini.github.io/DAppt.adya/overview.html>). The starter code (on the exercise page) draws the world, Zealandia in turquoise and three places (@fig-exercise). Participants (1) press *Run Code*, (2) replace "Chennai" and its numbers by their hometown, (3) change the colour `"red"`, and (4) add a fourth place. Longitude is counted from 0° to 360° so that Zealandia stays in one piece.
+No R experience is needed, and nothing has to be installed: the exercise runs in the browser. The starter code (on the exercise page) draws the world, Zealandia in turquoise and three places (@fig-exercise). Participants (1) press *Run Code*, (2) replace "Chennai" and its numbers by their hometown, (3) change the colour `"red"`, and (4) add a fourth place. Longitude is counted from 0° to 360° so that Zealandia stays in one piece.
 
 ```{r}
 #| label: fig-qr
 #| echo: false
-#| fig-cap: "QR code for the exercise page: https://adya-varshini.github.io/DAppt.adya/exercise.html"
-#| fig-width: 1.3
-#| fig-height: 1.3
+#| fig-cap: "QR code for the exercise page"
+#| fig-width: 1.5
+#| fig-height: 1.5
 #| fig-align: center
-exercise_url <- "https://adya-varshini.github.io/DAppt.adya/exercise.html"
+exercise_url <- "https://adya-varshini.github.io/Geospat./exercise.html"
 m <- unclass(qrcode::qr_code(exercise_url))
 par(mar = c(1, 1, 1, 1))
 image(t(m[nrow(m):1, ]), col = c("white", "black"), axes = FALSE, asp = 1)

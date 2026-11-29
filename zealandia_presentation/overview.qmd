@@ -44,7 +44,7 @@ R is free and has packages for each step:
 
 Most of us learned that Earth has seven continents. Scientists have proposed an **eighth: Zealandia**, in the South Pacific. About 94% of it lies under water; only New Zealand and New Caledonia rise above the sea. Nobody could see it on a normal map. With **elevation data** and a good colour scale, it appears.
 
-## What I will show you (10 minutes)
+## What I will show you?
 
 1. **Where are we?** From the Hochschule Fresenius campus we zoom out to the whole Earth.
 2. **The eighth continent.** Why Zealandia counts as a continent.

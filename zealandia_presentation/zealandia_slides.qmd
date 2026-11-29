@@ -51,6 +51,16 @@ Hiding in the South Pacific, about 18,000 km from this room: **Zealandia**.
 
 Zealandia is one example. The method is the same everywhere: **data with a location, turned into a map**.
 
+## Geospatial visualization with R {.full}
+
+**Geospatial visualization** = turning the "where" in your data into a map.
+
+<span class="chip">Data with a location</span><span class="chip">→ R</span><span class="chip">→ Map</span>
+
+**Our example:** how do we *see* a continent that is 94% underwater?
+
+<span class="chip">GEBCO elevation data</span><span class="chip">→ R (terra, ggplot2)</span><span class="chip">→ Map of Zealandia</span>
+
 ## Introducing the data {.full}
 
 ::: {.columns}
@@ -144,5 +154,6 @@ if (file.exists("zealandia_hist.png")) knitr::include_graphics("zealandia_hist.p
 Two humps: **shallow platform** and **deep ocean floor**. Almost nothing near 0 m: a continent that is almost entirely submerged looks like a plateau, not like land.
 
 ## Your turn {.qrs}
+
 
 <div class="qr" data-url="{{< meta site_url >}}exercise.html"></div>

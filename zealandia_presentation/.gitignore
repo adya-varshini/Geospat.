@@ -7,3 +7,6 @@ data/*.nc
 .RData
 *_cache/
 *.knit.md
+
+/.quarto/
+**/*.quarto_ipynb

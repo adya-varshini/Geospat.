@@ -1,6 +1,6 @@
 ---
 title: "Put yourself on the map"
-subtitle: "Geospatial visualization with R · beginner exercise (5 minutes)"
+subtitle: "Geospatial visualization with R ·  exercise "
 format: live-html
 engine: knitr
 toc: false
