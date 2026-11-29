@@ -12,6 +12,7 @@ format:
     hash: true
     embed-resources: true
     include-after-body: globe.html
+    pdf: true
 ---
 
 ## Where are we? {.wide}
@@ -155,5 +156,4 @@ Two humps: **shallow platform** and **deep ocean floor**. Almost nothing near 0 
 
 ## Your turn {.qrs}
 
-
-<div class="qr" data-url="{{< meta site_url >}}exercise.html"></div>
+<div class="qr" data-url="https://adya-varshini.github.io/Geospat./zealandia_presentation/docs/exercise.html"></div>

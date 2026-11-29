@@ -181,7 +181,7 @@ No R experience is needed, and nothing has to be installed: the exercise runs in
 #| fig-width: 1.5
 #| fig-height: 1.5
 #| fig-align: center
-exercise_url <- "https://adya-varshini.github.io/Geospat./exercise.html"
+exercise_url <- "https://adya-varshini.github.io/Geospat./zealandia_presentation/docs/exercise.html"
 m <- unclass(qrcode::qr_code(exercise_url))
 par(mar = c(1, 1, 1, 1))
 image(t(m[nrow(m):1, ]), col = c("white", "black"), axes = FALSE, asp = 1)
